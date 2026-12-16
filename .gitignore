@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# 数据（原始/中间/结果数据体量巨大，不上传 GitHub，见 data/README.md）
+*.npz
+*.parquet
+*.csv.gz
+*.npy
+*.h5
+data/database/*.csv
+data/database/*.sqlite3
+data/database/*.db
+!data/database/sample_grid.csv
+
+# 运行产物
+output/
+out/
+out_*/
+results/
+figs/
+figs2/
+figs4/
+*.log
+*.npz.meta.json
+
+# 编辑器/系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+docs/我的 EndNote 个人图书馆 .Data/PDF/

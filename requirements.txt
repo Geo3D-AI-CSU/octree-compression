@@ -1,0 +1,9 @@
+# 核心依赖（算法、权重搜索与配图）
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+pyarrow>=12.0
+matplotlib>=3.7
+
+# 可选：测试
+pytest>=7.0
